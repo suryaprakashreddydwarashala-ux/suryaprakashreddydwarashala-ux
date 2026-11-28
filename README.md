@@ -90,7 +90,7 @@
 End-to-end analysis of retail sales data to identify top-performing products, regional trends and revenue opportunities. Built interactive dashboards and delivered actionable recommendations that improved decision-making for sales teams.
 
 - **Tech Stack:** `SQL` · `Python (Pandas, Matplotlib, Seaborn)` · `Power BI` · `Excel`
-- **GitHub:** [🔗 View Repository](https://github.com/suryaprakashreddydwarashala-ux/REPO-NAME) <!-- ✏️ EDIT: paste your repo link here -->
+- **GitHub:** [https://github.com/suryaprakashreddydwarashala-ux/sales-performance-dashboard.git) <!-- ✏️ EDIT: paste your repo link here -->
 
 <br/>
 
